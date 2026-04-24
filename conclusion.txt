@@ -1,0 +1,12 @@
+PROJECT CONCLUSIONS
+
+1. What was learned during the project:
+During the development of this project, we learned how to design and implement Java programs that handle file input and output operations. We improved our understanding of data structures, file processing, and the transformation of raw data into meaningful reports. Additionally, we strengthened our skills in modular programming and clean code practices.
+
+2. Possible applications in professional life:
+The knowledge acquired in this project can be applied in real-world scenarios such as data analysis, report generation systems, and business intelligence solutions. Processing structured data from files is a fundamental skill in software engineering, especially in systems that manage large volumes of transactional information.
+
+3. Difficulties encountered:
+The main challenges included managing multiple input files, ensuring data consistency, and implementing correct sorting algorithms for the reports. Additionally, handling file formats and validating incorrect or inconsistent data required careful design and testing.
+
+This project demonstrates the complete process of data generation, processing, and reporting using structured file handling in Java.
